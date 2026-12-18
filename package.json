@@ -1,0 +1,58 @@
+{
+  "name": "dsh-cheso-video",
+  "version": "0.1.0",
+  "description": "Create videos from scripts, product briefs, and reference materials with Cheso in DeepSeek Harness.",
+  "exports": {
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "./assets/icon-512.png",
+  "files": [
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "assets",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.1"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dsh-cheso-design": ">=0.1.10"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cheso",
+    "video",
+    "video-generation",
+    "motion-graphics",
+    "short-video",
+    "product-demo"
+  ],
+  "author": "Cheso",
+  "license": "MIT",
+  "homepage": "https://cheso.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cheso-ai-platform/dsh-cheso-video.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cheso-ai-platform/dsh-cheso-video/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

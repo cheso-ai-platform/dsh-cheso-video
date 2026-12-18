@@ -1,6 +1,6 @@
 {
   "name": "dsh-cheso-video",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create videos from scripts, product briefs, and reference materials with Cheso in DeepSeek Harness.",
   "exports": {
     "./cordis.patch.yml": "./cordis.patch.yml",
@@ -29,7 +29,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "dsh-cheso-design": ">=0.1.10"
+    "dsh-cheso-design": ">=0.1.11"
   },
   "keywords": [
     "deepseek-harness",
